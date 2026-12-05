@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-30",
-  "lastUpdatedLabel": "2026-11-30（排程自動更新）",
+  "lastUpdated": "2026-12-05",
+  "lastUpdatedLabel": "2026-12-05（排程自動更新）",
   "competitors": [
     {
       "id": "apmic",
@@ -906,6 +906,38 @@
       "title": "伊雲谷自結10月轉盈為虧，單月淨損約200萬元，第三季稅後淨利年減逾86%，股價達注意交易標準",
       "url": "https://money.udn.com/money/story/5710/9899267",
       "note": "10月合併營收已記錄為年增15.8%，但這次自結數字顯示獲利卻由盈轉虧，公司歸因毛利率下滑；雲代理商「營收做大、毛利率撐不住」的結構性問題再添一例，正好對照 iKala AI Service 想靠具名客戶ROI與毛利率改善卡位的差異化敘事，也是日本合資擴張（11/13 C&R）尚未反映在獲利面的訊號。"
+    },
+    {
+      "company": "opview",
+      "date": "2026-11-24",
+      "cat": "cap",
+      "title": "意藍因股價劇烈波動依規公告10月自結獲利，10月稅後淨利812萬元，前10月累計EPS達2.49元",
+      "url": "https://www.ctee.com.tw/news/20261124700175-430502",
+      "note": "意藍10月獲利較去年同期微減，但因股價異常波動被迫依規揭露財務細節，顯示 Agent Tools API 題材炒熱股價後，市場對其基本面的檢視也更嚴格；iKala 規劃 Datahub+MCP 上市敘事時，可觀察意藍「題材先行、財報分批驗證」的資訊揭露節奏。"
+    },
+    {
+      "company": "opview",
+      "date": "2026-12-03",
+      "cat": "lead",
+      "title": "意藍總經理楊立偉於凱基證券法說會喊話，AI Agent應用加速落地可望挹注智能搜尋與雲端資料分析兩大產品線，看好今年獲利優於去年、樂觀展望2027",
+      "url": "https://www.ctee.com.tw/news/20261203700291-439901",
+      "note": "緊接10月自結獲利公告之後，總座公開對法人重申 AI Agent 需求帶動營運優於去年，顯示意藍持續把 Agent Tools API 題材轉化為對外法人溝通的核心敘事；是 iKala 評估 Datahub+MCP 上市後如何對法人／客戶講故事時可參考的對照案例。"
+    },
+    {
+      "company": "awoo",
+      "date": "2026-12-02",
+      "cat": "prod",
+      "title": "awoo AI 標籤功能導入日本戶外品牌 LOGOS 電商，標籤導流用戶站內回遊率約2倍、購買率約3.5倍，銷售貢獻佔整體43.8%",
+      "url": "https://prtimes.jp/main/html/rd/p/000000178.000050088.html",
+      "note": "awoo 持續在日本市場累積具體量化成效案例（本次為戶外品牌LOGOS），延續其「產品化＋可驗證ROI」在日本市場的領先優勢，是 iKala Kuroma／Kolr 想在日本市場建立具名客戶案例、量化成效敘事時的直接對照基準。"
+    },
+    {
+      "company": "largitdata",
+      "date": "2026-12-01",
+      "cat": "prod",
+      "title": "大數軟體 InfoMiner Election Lab 回測台灣20場選舉、35萬筆資料，剖析網路聲量與好感度指標為何在台中市長選舉「失靈」",
+      "url": "https://www.largitdata.com/en/blog/polls-vs-taiwan-2026-election-results/",
+      "note": "LargitData 用自家聲量／好感度分析引擎大規模回測選舉預測準確度，公開驗證其核心輿情分析方法論的嚴謹度；跟 iKala Marketing 線想靠 Kolr 資料力建立分析權威的方向類似，但應用場景偏向政治選舉而非品牌輿情，值得觀察其是否將同套方法論反向包裝回企業客戶服務。"
     }
   ]
 }
