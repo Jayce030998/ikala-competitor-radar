@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08",
-  "lastUpdatedLabel": "2026-12-08（排程自動更新）",
+  "lastUpdated": "2026-12-09",
+  "lastUpdatedLabel": "2026-12-09（排程自動更新）",
   "competitors": [
     {
       "id": "apmic",
@@ -938,6 +938,22 @@
       "title": "大數軟體 InfoMiner Election Lab 回測台灣20場選舉、35萬筆資料，剖析網路聲量與好感度指標為何在台中市長選舉「失靈」",
       "url": "https://www.largitdata.com/en/blog/polls-vs-taiwan-2026-election-results/",
       "note": "LargitData 用自家聲量／好感度分析引擎大規模回測選舉預測準確度，公開驗證其核心輿情分析方法論的嚴謹度；跟 iKala Marketing 線想靠 Kolr 資料力建立分析權威的方向類似，但應用場景偏向政治選舉而非品牌輿情，值得觀察其是否將同套方法論反向包裝回企業客戶服務。"
+    },
+    {
+      "company": "ecloudvalley",
+      "date": "2026-12",
+      "cat": "exp",
+      "title": "伊雲谷集團旗下新設顧問子公司「雲爍數位科技（eCloudXD）」成立，定位全方位雲端數位策略顧問，協助企業導入 Salesforce 並整合 CRM 與既有資料平台",
+      "url": "https://www.ithome.com.tw/pr/180863",
+      "note": "伊雲谷從「雲端代理商」角色再往「企業數位轉型顧問」延伸，貼近 iKala Nexus 企業AI控制塔的顧問定位；iKala 可持續用具名客戶 ROI 與毛利率改善案例，與其比較顧問服務落地深度，而非單純比雲端轉售規模。"
+    },
+    {
+      "company": "bohong",
+      "date": "2026-12-08",
+      "cat": "partner",
+      "title": "博弘雲端與子公司宏庭科技攜手遠傳電信舉辦首屆「Next AI Day」，現場展示 AICOM AI Gateway、Databricks 數據平台、資安治理架構，壓軸座談聚焦 MCP 讓舊系統安全接上 AI 的實戰應用",
+      "url": "https://www.cna.com.tw/news/afe/202612080303.aspx",
+      "note": "遠傳電信背書＋AICOM AI Gateway＋MCP現場實戰示範，直接對標 iKala Nexus 企業AI控制塔定位，也正面撞上 iKala 規劃中的 Datahub+MCP 方向，是 AI Service 線目前最值得盯的生態結盟信號。"
     }
   ]
 }
