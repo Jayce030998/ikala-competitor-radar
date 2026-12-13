@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09",
-  "lastUpdatedLabel": "2026-12-09（排程自動更新）",
+  "lastUpdated": "2026-12-13",
+  "lastUpdatedLabel": "2026-12-13（排程自動更新）",
   "competitors": [
     {
       "id": "apmic",
@@ -954,6 +954,22 @@
       "title": "博弘雲端與子公司宏庭科技攜手遠傳電信舉辦首屆「Next AI Day」，現場展示 AICOM AI Gateway、Databricks 數據平台、資安治理架構，壓軸座談聚焦 MCP 讓舊系統安全接上 AI 的實戰應用",
       "url": "https://www.cna.com.tw/news/afe/202612080303.aspx",
       "note": "遠傳電信背書＋AICOM AI Gateway＋MCP現場實戰示範，直接對標 iKala Nexus 企業AI控制塔定位，也正面撞上 iKala 規劃中的 Datahub+MCP 方向，是 AI Service 線目前最值得盯的生態結盟信號。"
+    },
+    {
+      "company": "systex",
+      "date": "2026-12-10",
+      "cat": "cap",
+      "title": "精誠資訊公告 11 月合併營收 49.22 億元，月增 38.1%、年增 35.91%；累計前 11 月營收 548.71 億元，年增 39.23%",
+      "url": "https://winvest.tw/News/Detail/100350",
+      "note": "台灣大收購交割完成後，精誠單月營收成長進一步加速（由 10 月年增 11.64% 跳升至 11 月年增 35.91%），顯示電信巨頭＋SI 整併後的規模效應正快速顯現；iKala AI Service 在用具名客戶 ROI 與毛利率改善爭取話語權時，需正視對手營收量體擴張速度持續拉大。"
+    },
+    {
+      "company": "ecloudvalley",
+      "date": "2026-12-10",
+      "cat": "cap",
+      "title": "伊雲谷公告 2026 年 11 月合併營收 11.31 億元，月減 8.02%、年增 16.72%，累計 1–11 月 121.35 億元（+6.16%）",
+      "url": "https://winvest.tw/News/Detail/100365",
+      "note": "繼 10 月自結由盈轉虧、股價列注意股之後，11 月營收月減但年增仍有雙位數，顯示獲利結構調整（低毛利產品過渡期）尚未反映在營收上；可持續作為 iKala AI Service 用具名客戶 ROI 與毛利率改善卡位時的財務對照指標。"
     }
   ]
 }
