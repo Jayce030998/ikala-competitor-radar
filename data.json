@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-17",
-  "lastUpdatedLabel": "2026-12-17（排程自動更新）",
+  "lastUpdated": "2026-12-18",
+  "lastUpdatedLabel": "2026-12-18（排程自動更新）",
   "competitors": [
     {
       "id": "apmic",
@@ -986,6 +986,22 @@
       "title": "91APP 公告 2026 年 11 月合併營收 2.35 億元，創 69 個月以來單月新高，年增 11.95%、月增 27.39%；累計 1–11 月營收 20.77 億元，年增 29.14%",
       "url": "https://winvest.tw/News/Detail/101328",
       "note": "在資料外洩事件延燒逾兩個月、全家／無印良品／康那香等品牌客戶陸續證實受害的情況下，91APP 單月營收仍創歷史新高，顯示其電商 SaaS 客戶黏著度短期內未因信任危機明顯流失；對 iKala Marketing 線而言，這提醒光靠「AI 原生資料治理／信任」敘事未必能立即轉化為對手客戶流失或商機，Kolr／Kuroma 仍需證明具體差異化價值，而非僅訴諸對手的資安風險。"
+    },
+    {
+      "company": "apmic",
+      "date": "2026-12-15",
+      "cat": "other",
+      "title": "APMIC 發布《2026 台灣自主 AI 發展年度趨勢報告》，指出 82% 企業專案聚焦資料主權與資安合規，企業關注焦點正從「能否使用」轉向「能否掌控」",
+      "url": "https://makerpro.cc/2026/12/apmic-data-sovereignty-key-to-enterprise-ai-adoption-in-taiwan/",
+      "note": "APMIC 用自身累積的 871 件企業專案樣本，搶先把「資料主權／自主掌控」定義為台灣企業 AI 導入的主流需求與評比標準，這正是 iKala Nexus 想主打的「企業 AI 控制塔」敘事腹地；對手已先一步用報告搶佔話語權，iKala 需加快以 Nexus／TMMLU+ 搭配具名客戶案例證明掌控力與治理能力，避免敘事主導權被 APMIC 卡位。"
+    },
+    {
+      "company": "opview",
+      "date": "2026-12-14",
+      "cat": "cap",
+      "title": "意藍資訊公告 2026 年 11 月合併營收 1,975.1 萬元，月增 0.93%、年減 10.32%；累計 1–11 月營收 1.94 億元，年增 2.85%",
+      "url": "https://winvest.tw/News/Detail/101374",
+      "note": "意藍單月營收年減但累計仍小幅成長，顯示其傳統輿情監測本業成長動能趨緩，須靠新推的 OpView Agent Tools API／AI Search Platform 等 Agent 化產品挹注營收；這與 iKala 規劃中的 Datahub+MCP 高度重疊，營收數字可作為追蹤對手新產品商業化進度的觀察指標。"
     }
   ]
 }
