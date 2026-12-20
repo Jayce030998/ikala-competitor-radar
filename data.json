@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19",
-  "lastUpdatedLabel": "2026-12-19（排程自動更新）",
+  "lastUpdated": "2026-12-20",
+  "lastUpdatedLabel": "2026-12-20（排程自動更新）",
   "competitors": [
     {
       "id": "apmic",
@@ -1002,6 +1002,22 @@
       "title": "意藍資訊公告 2026 年 11 月合併營收 1,975.1 萬元，月增 0.93%、年減 10.32%；累計 1–11 月營收 1.94 億元，年增 2.85%",
       "url": "https://winvest.tw/News/Detail/101374",
       "note": "意藍單月營收年減但累計仍小幅成長，顯示其傳統輿情監測本業成長動能趨緩，須靠新推的 OpView Agent Tools API／AI Search Platform 等 Agent 化產品挹注營收；這與 iKala 規劃中的 Datahub+MCP 高度重疊，營收數字可作為追蹤對手新產品商業化進度的觀察指標。"
+    },
+    {
+      "company": "twsc",
+      "date": "2026-12-10",
+      "cat": "cap",
+      "title": "台智雲公告 2026 年第 3 季財報，單季每股盈餘（EPS）1.31 元，同步公告第三季現金流量表",
+      "url": "https://www.nstock.tw/news/article_m?id=578659",
+      "note": "繼 9 月品牌升級「Taiwan AI Cloud」啟動上市櫃計畫後，台智雲 Q3 單季 EPS 跳升至 1.31 元，顯示其主權 AI／算力代工業務獲利能力持續改善；是 iKala AI Service 想用「具名客戶 ROI、毛利率改善」敘事卡位同一市場時，需要持續追蹤的對手財務驗證指標。"
+    },
+    {
+      "company": "bohong",
+      "date": "2026-12",
+      "cat": "partner",
+      "title": "宏庭科技取得 Google Cloud「公部門與教育機構專業認證」（Public Sector & EDU Competency），曾協助中央行政機關部署流感防治、COVID-19 確診回報等公衛系統上雲",
+      "url": "https://www.bnext.com.tw/article/93508/microfusion_202612",
+      "note": "繼先前資安專業認證、機器學習專業認證後，宏庭再疊加公部門與教育機構認證，持續鞏固其在政府與公部門雲端／生成式 AI 導入案場的資歷背書；與 APMIC、台智雲鎖定政府客戶的打法同一戰場，也提醒 iKala Nexus／TMMLU+ 想用具名客戶 ROI 卡位政府案場時，博弘已有更久的公部門認證積累。"
     }
   ]
 }
