@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-23",
-  "lastUpdatedLabel": "2026-12-23（排程自動更新）",
+  "lastUpdated": "2026-12-24",
+  "lastUpdatedLabel": "2026-12-24（排程自動更新）",
   "competitors": [
     {
       "id": "apmic",
@@ -1058,6 +1058,22 @@
       "title": "Appier 研究團隊三篇論文獲 ICLR 2027 收錄，含模型合併效率方法 αTransfer 與風險評估方法 PRISM",
       "url": "https://www.ctee.com.tw/news/20261218701913-431202",
       "note": "ICLR 2027 投稿量年增逾 130%、錄取率僅 24%，Appier 持續用頂尖學術會議論文強化 agentic AI 技術可信度，延續其用研究驅動敘事包裝產品的打法；跟 iKala 想靠 TMMLU+ 建立繁中評測權威、以研究背書支撐 Nexus 敘事的路線相同，值得持續追蹤對手把學術成果轉化為產品賣點的速度。"
+    },
+    {
+      "company": "app91",
+      "date": "2026-12-10",
+      "cat": "partner",
+      "title": "Meta 個人 AI 助理「Muse」正式在台上線，91APP 與 momo、華碩等共 11 家業者列入首波合作夥伴",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5668415",
+      "note": "91APP 持續用「電商系統＋平台夥伴」綁定搶占新流量入口，這次搶先卡位 Meta 個人 AI 代理的購物合作名單，跟 iKala Marketing 線想靠 Kolr／Kuroma 切入 agentic 行銷入口的方向屬同一戰場，顯示電商系統整合派在爭取 AI 平台流量入口上動作更快，即使資安事件延燒仍未減緩其生態綁定布局。"
+    },
+    {
+      "company": "systex",
+      "date": "2026-12-21",
+      "cat": "lead",
+      "title": "精誠資訊公告董事謝金河因轉讓持股超過選任時二分之一當然解任，將於 12/31 召開股東臨時會全面改選董事",
+      "url": "https://m.moneydj.com/news/twStock/794ddf60-e305-49e4-8a2b-60dc161efb0a",
+      "note": "繼 11 月台灣大收購交割完成、精誠正式併入電信集團版圖後，董事異動與全面改選顯示新大股東正加速重整董事會治理結構；iKala 對外溝通「非電信集團出身、獨立 AI 原生」差異化定位時，可持續觀察 12/31 改選後的董事會組成作為最新對照素材。"
     }
   ]
 }
